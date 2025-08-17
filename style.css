@@ -1,0 +1,223 @@
+/* Стили */
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #11141f;
+  background-color: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+/* Header */
+.navbar-nav .nav-link {
+  color: #11141f;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #32e478;
+  text-decoration: none;
+}
+
+/* Кнопка- request a quote */
+.btn-quote {
+  color: #11141f;
+  border: 1px solid #11141f;
+  border-radius: 16px;
+  padding: 0.5rem 1.5rem;
+  font-weight: 500;
+  background-color: transparent;
+  transition: background-color 0.3s, color 0.3s;
+  text-decoration: none;
+}
+
+.btn-quote:hover {
+  background-color: #11141f;
+  color: #fff;
+  text-decoration: none;
+}
+
+/* hero */
+.hero h1 {
+  font-weight: 700;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  max-width: 480px;
+}
+
+.hero p {
+  max-width: 480px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.btn-book {
+  background-color: #11141f;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 24px;
+  color: white;
+  font-weight: 500;
+  transition: background-color 0.3s;
+}
+
+.btn-book:hover {
+  background-color: #333;
+}
+
+
+.partners img {
+  max-height: 25px;
+  opacity: 0.6;
+  transition: opacity 0.3s ease;
+}
+
+.partners img:hover {
+  opacity: 1;
+}
+
+/* services */
+.services h2 {
+  font-weight: 700;
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+}
+
+.highlight {
+  background-color: #b8ff69;
+  border-radius: 6px;
+  padding: 2px 6px;
+  font-weight: 700;
+  color: #11141f;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+.highlight-dark {
+  background-color: #fff;
+  border-radius: 6px;
+  padding: 2px 6px;
+  font-weight: 700;
+  color: #11141f;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
+/* Сетка карточек */
+.service-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 16px;
+  padding: 1.5rem 1.8rem;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.1);
+  gap: 1rem;
+  transition: transform 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+}
+
+.service-card.light {
+  background-color: #f3f3f3;
+  color: #11141f;
+  box-shadow: 0 0 3px rgba(0, 0, 0, 0.15);
+}
+
+.service-card.green {
+  background-color: #b8ff69;
+  color: #11141f;
+}
+
+.service-card.dark {
+  background-color: #11141f;
+  color: white;
+}
+
+/* Текст и ссылки внутри карточек */
+.service-text h3 {
+  font-weight: 700;
+  font-size: 1.1rem;
+  max-width: 60%;
+  margin-bottom: 0.7rem;
+}
+
+.learn-more {
+  text-decoration: none;
+  font-weight: 500;
+  color: inherit;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.learn-more:hover {
+  color: #32e478;
+}
+
+.arrow {
+  font-weight: 700;
+}
+
+/* Иллюстрации внутри карточек */
+.service-img img {
+  max-width: 90px;
+  height: auto;
+  user-select: none;
+}
+
+/* CTA-call to action */
+.cta {
+  background-color: #f6f6f6;
+  padding: 2rem 2rem;
+  border-radius: 24px;
+  margin-top: 3rem;
+  gap: 2rem;
+}
+
+.cta-text h3 {
+  font-weight: 700;
+  font-size: 1.8rem;
+}
+
+.cta-text p {
+  font-weight: 400;
+  max-width: 420px;
+  margin-bottom: 1rem;
+}
+
+.btn-proposal {
+  background-color: #11141f;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 24px;
+  color: white;
+  font-weight: 500;
+  transition: background-color 0.3s;
+}
+
+.btn-proposal:hover {
+  background-color: #333;
+}
+
+.cta-image img {
+  max-width: 200px;
+  height: auto;
+  user-select: none;
+}
+
+/* Адаптивность */
+@media (max-width: 767px) {
+  .hero {
+    flex-direction: column;
+  }
+
+  .hero-text, .hero-image {
+    max-width: 100%;
+  }
+
+  .service-text h3 {
+    max-width: 100%;
+  }
+}
